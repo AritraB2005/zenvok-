@@ -1,15 +1,15 @@
-/* Zenvok Software — palette taken from the logo */
+/* Zenvok Software — rich palette built on the logo colours */
 :root {
-  --blue: #1F5FC1;
-  --cyan: #04AFCB;
-  --mint: #00DBA2;
-  --ink: #141A2E;
-  --ink-2: #4A5168;
+  --blue: #1D3FD6;
+  --cyan: #0A9FC4;
+  --mint: #00C795;
+  --ink: #0E1433;
+  --ink-2: #454C6E;
   --ink-3: #8A90A2;
-  --line: #E4E6EC;
+  --line: #E1E5F2;
   --bg: #FFFFFF;
-  --tint: #F5F6F8;
-  --dark: #0D1222;
+  --tint: #F1F4FD;
+  --dark: #0A1033;
   --grad: linear-gradient(90deg, var(--blue), var(--cyan) 55%, var(--mint));
   --radius: 22px;
   --font: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
@@ -81,8 +81,8 @@ h4 { font-size: 17px; font-weight: 600; letter-spacing: -.01em; }
   font: inherit; font-size: 16px; font-weight: 500; border: 0; cursor: pointer;
   padding: 13px 24px; border-radius: 999px; transition: transform .2s, background .2s, box-shadow .2s;
 }
-.btn-primary { background: var(--blue); color: #fff; }
-.btn-primary:hover { background: #1a51a6; box-shadow: 0 8px 24px -10px rgba(31,95,193,.6); }
+.btn-primary { background: linear-gradient(135deg, var(--blue), #1A7FD0); color: #fff; }
+.btn-primary:hover { background: linear-gradient(135deg, #1631B0, #1670BC); box-shadow: 0 10px 28px -10px rgba(29,63,214,.65); }
 .btn:active { transform: scale(.98); }
 .link-arrow { color: var(--blue); font-size: 16px; font-weight: 500; }
 .link-arrow::after { content: " ›"; transition: margin .2s; }
@@ -96,7 +96,7 @@ h4 { font-size: 17px; font-weight: 600; letter-spacing: -.01em; }
 .run {
   margin: 80px auto 0; max-width: 760px; text-align: left;
   background: var(--dark); color: #C9CEDB; border-radius: 18px;
-  box-shadow: 0 40px 80px -40px rgba(13,18,34,.55);
+  box-shadow: 0 40px 80px -40px rgba(10,16,51,.6);
   overflow: hidden; font-family: var(--mono); font-size: 13.5px;
 }
 .run-bar { display: flex; align-items: center; gap: 7px; padding: 14px 18px; border-bottom: 1px solid rgba(255,255,255,.07); }
@@ -156,7 +156,7 @@ h4 { font-size: 17px; font-weight: 600; letter-spacing: -.01em; }
 .checks.light li::before { border-color: var(--mint); }
 
 /* Performance */
-.section.dark { background: var(--dark); color: #fff; }
+.section.dark { background: radial-gradient(900px 420px at 85% 0%, rgba(10,159,196,.18), transparent 70%), radial-gradient(800px 400px at 0% 100%, rgba(29,63,214,.28), transparent 70%), var(--dark); color: #fff; }
 .dark .sub { color: #9AA1B4; }
 .perf { display: grid; grid-template-columns: 1fr 1.05fr; gap: 64px; align-items: center; }
 .perf .checks { margin-top: 34px; columns: 2; column-gap: 24px; }

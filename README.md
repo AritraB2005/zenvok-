@@ -3,7 +3,7 @@
 Static, single-page site for Zenvok's software testing & QA services. No build step.
 
 - `index.html` – content and structure
-- `styles.css` – design (logo palette: `#1F5FC1` → `#04AFCB` → `#00DBA2`, ink `#141A2E`)
+- `styles.css` – design (logo palette: `#1D3FD6` → `#0A9FC4` → `#00C795`, ink `#0E1433`)
 - `script.js` – menu, scroll reveals, contact form
 - `assets/` – logo files
 
